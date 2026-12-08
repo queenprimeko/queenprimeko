@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hello, I'm queenprimeko 👋
 
-<!--
-**queenprimeko/queenprimeko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data enthusiast turning messy datasets into clear, actionable stories. Based in Singapore.
 
-Here are some ideas to get you started:
+<details>
+<summary><b>Quick intro</b></summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- usually building small tools nobody asked for
+- currently deep in analytics
+- probably overthinking a database schema right now
+
+<p align="center">
+  <img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=queenprimeko&hide_border=true&theme=react-dark" alt="Contribution graph" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=queenprimeko&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=radical" alt="queenprimeko GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Pandas-58a6ff?style=for-the-badge&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/Jupyter-58a6ff?style=for-the-badge&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Python-58a6ff?style=for-the-badge&logoColor=white" alt="Python" />
+</p>
+
+</details>
+
+<sub>Open to interesting conversations and collabs.</sub>
